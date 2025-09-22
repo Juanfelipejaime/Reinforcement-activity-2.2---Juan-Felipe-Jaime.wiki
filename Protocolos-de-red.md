@@ -4,6 +4,6 @@ Se da la incorporación de este protocolo de comunicación ya que desde su creac
 MQTT se basa en el patrón de mensajería publicación-suscripción. Este modelo desacopla a los clientes (dispositivos) entre sí, lo que facilita una arquitectura flexible y escalable.
 
 Se conforma de:
-*Broker (Agente o Servidor): Es el nodo central que recibe todos los mensajes de los clientes y se encarga de distribuirlos a los clientes de destino apropiados
-*Cliente: Es cualquier dispositivo (desde un microcontrolador hasta un servidor completo) que se conecta al broker. Los clientes pueden actuar como publicadores y suscriptores simultáneamente, lo que permite la comunicación bidireccional
+* Broker (Agente o Servidor): Es el nodo central que recibe todos los mensajes de los clientes y se encarga de distribuirlos a los clientes de destino apropiados
+* Cliente: Es cualquier dispositivo (desde un microcontrolador hasta un servidor completo) que se conecta al broker. Los clientes pueden actuar como publicadores y suscriptores simultáneamente, lo que permite la comunicación bidireccional
 * Tópico (Topic): Es una cadena utilizada por el broker para filtrar mensajes para los clientes conectados, organizando la información en una jerarquía.
