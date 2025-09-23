@@ -18,3 +18,8 @@ Para plantear la simulación del diseño se utilizaron los siguientes dispositiv
 Para verificar la conectividad se verifico que se pudiera hacer ping entre los diferentes dispositivos que conforman la red, así se verifico que la red local se pudiera interconectar entre ella misma y luego se realizo ping con el PC0 para verificar que el enrutamiento funcionara correctamente y se conectara con el servidor IoT.
 
 <img width="674" height="226" alt="image" src="https://github.com/user-attachments/assets/09eb04f8-1eae-4666-92cf-d1dfb2ac6391" />
+
+Tambien se valido que se puediera ingresar al servidor IoT desde el PC0 a travez del web browser.
+
+<img width="687" height="309" alt="image" src="https://github.com/user-attachments/assets/360999ce-9099-42ec-8be2-ea99fb6c3384" />
+
