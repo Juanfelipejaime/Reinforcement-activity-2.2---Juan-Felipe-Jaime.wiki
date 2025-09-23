@@ -10,8 +10,11 @@ El sistema IoT debe poder abarcar grandes distancias para hacer seguimiento a m�
 ## Considerando el tipo de red
 
 Se consideran múltiples sensores como:
+
 El módulo MPU6050 combina en un solo dispositivo un acelerómetro triaxial y un giroscopio triaxial, lo que permite medir tanto la aceleración como la velocidad angular en los tres ejes cartesianos. Estas mediciones posibilitan la detección de cambios en la inclinación y desplazamientos anómalos del terreno.
+
 Un Módulo de vibraciones SW-420 utilizado corresponde a un módulo simple de bajo costo que detecta vibraciones o movimientos bruscos. Su funcionamiento es de tipo digital.
+
 Sensor de humedad del suelo FC-28 empleado corresponde a un modelo resistivo básico, compuesto por dos electrodos expuestos que se insertan directamente en el terreno. Su funcionamiento se basa en la variación de la conductividad eléctrica entre ambas placas, la cual depende de la cantidad de agua presente en el suelo.
 
 Los sensores se conectan a un microcontrolador Arduino UNO programado para que lea los datos que provienen de los sensores y que superados unos valores predeterminados se activen las alarmas cuando las condiciones estén dadas para que ocurra un derrumbe, también los datos son transmitidos periódicamente a un observador a través de internet.
