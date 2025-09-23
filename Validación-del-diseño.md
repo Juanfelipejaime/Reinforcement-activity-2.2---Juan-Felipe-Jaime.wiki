@@ -9,3 +9,12 @@ Para plantear la simulación del diseño se utilizaron los siguientes dispositiv
 
 <img width="682" height="348" alt="image" src="https://github.com/user-attachments/assets/e0c6ad28-5abd-4e7c-9db2-e67469ea7f1f" />
 
+## Implementar el diseño
+* Se utilizo el protocolo de wifi a través de un access point para simular la conexión entre los dispositivos de IoT con la red WAN.
+* Para la parte del internet se conectaron los routers utilizando una ruta estática para darle simplicidad a la configuración.
+* El resto de dispositivos se conectaron utilizando cable de cobre.
+
+## Verificar conectividad
+Para verificar la conectividad se verifico que se pudiera hacer ping entre los diferentes dispositivos que conforman la red, así se verifico que la red local se pudiera interconectar entre ella misma y luego se realizo ping con el PC0 para verificar que el enrutamiento funcionara correctamente y se conectara con el servidor IoT.
+
+<img width="674" height="226" alt="image" src="https://github.com/user-attachments/assets/09eb04f8-1eae-4666-92cf-d1dfb2ac6391" />
