@@ -23,3 +23,7 @@ Tambien se valido que se puediera ingresar al servidor IoT desde el PC0 a travez
 
 <img width="687" height="309" alt="image" src="https://github.com/user-attachments/assets/360999ce-9099-42ec-8be2-ea99fb6c3384" />
 
+Finalmente se configuro el protocolo MQTT utilizando el servidor IoT como broker y el PC0, la alarma y el medidor de humedad como clientes los cual se se suscribieron a un Topic y al realizar una publicación se observa como esta se recibe por parte de los subscriptores.
+
+<img width="1322" height="672" alt="image" src="https://github.com/user-attachments/assets/7867daeb-a9eb-4952-89b0-7cec76f80342" />
+
